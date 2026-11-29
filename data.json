@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28T07:23:23+00:00",
+  "updated_at": "2026-11-29T20:18:14+00:00",
   "seasons": [
     "Summer"
   ],
   "counts": {
-    "total": 75,
-    "design": 51,
+    "total": 74,
+    "design": 50,
     "verification": 24
   },
   "roles": [
@@ -82,23 +82,6 @@
         "silicon validation",
         "validation",
         "validation engineer"
-      ]
-    },
-    {
-      "id": "f00b0c0f-1730-4bda-a994-e45d93f6cce9",
-      "company": "RTX",
-      "title": "FPGA Electrical Engineer Intern",
-      "url": "https://go.vansh.nyc/1KX",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "season": "Summer",
-      "sponsorship": "U.S. Citizenship is Required",
-      "posted": 1795576287,
-      "lane": "design",
-      "source": "community",
-      "keywords": [
-        "fpga"
       ]
     },
     {
