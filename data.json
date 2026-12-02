@@ -1,14 +1,48 @@
 {
-  "updated_at": "2026-11-29T20:18:14+00:00",
+  "updated_at": "2026-12-02T01:55:03+00:00",
   "seasons": [
     "Summer"
   ],
   "counts": {
-    "total": 74,
-    "design": 50,
+    "total": 75,
+    "design": 51,
     "verification": 24
   },
   "roles": [
+    {
+      "id": "ff2a9699-5faa-4ee4-abda-ffc8fd0382a1",
+      "company": "Rivian",
+      "title": "FPGA Design Intern",
+      "url": "https://go.vansh.nyc/1OF",
+      "locations": [
+        "Champaign, IL"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1796173709,
+      "lane": "design",
+      "source": "community",
+      "keywords": [
+        "fpga"
+      ]
+    },
+    {
+      "id": "7d12c5de-c976-4919-96a4-2c5c5d4f0011",
+      "company": "Motorola",
+      "title": "SOC Analyst Intern",
+      "url": "https://go.vansh.nyc/1Oc",
+      "locations": [
+        "San Antonio, TX"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1796164710,
+      "lane": "design",
+      "source": "community",
+      "keywords": [
+        "soc"
+      ]
+    },
     {
       "id": "ed1b308c-1b30-4565-9c7a-d0b16aa1127e",
       "company": "Lockheed Martin",
@@ -122,23 +156,6 @@
         "design verification",
         "verification",
         "verification engineer"
-      ]
-    },
-    {
-      "id": "7f971ab1-5c85-41fb-84e6-5e9a5483cd7e",
-      "company": "Altera",
-      "title": "FPGA Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1Et",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "season": "Summer",
-      "sponsorship": "Other",
-      "posted": 1795133515,
-      "lane": "design",
-      "source": "community",
-      "keywords": [
-        "fpga"
       ]
     },
     {
