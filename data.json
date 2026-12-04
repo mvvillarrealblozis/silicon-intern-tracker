@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-02T01:55:03+00:00",
+  "updated_at": "2026-12-04T07:42:06+00:00",
   "seasons": [
     "Summer"
   ],
   "counts": {
-    "total": 75,
-    "design": 51,
-    "verification": 24
+    "total": 77,
+    "design": 52,
+    "verification": 25
   },
   "roles": [
     {
@@ -178,6 +178,42 @@
       ]
     },
     {
+      "id": "a97b8316-c428-4313-9ef5-b1d91ced1173",
+      "company": "Ralliant",
+      "title": "System Level Verification Engineer Intern",
+      "url": "https://go.vansh.nyc/1QM",
+      "locations": [
+        "Remote",
+        "United States"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1795132800,
+      "lane": "verification",
+      "source": "community",
+      "keywords": [
+        "verification",
+        "verification engineer"
+      ]
+    },
+    {
+      "id": "590c157b-d0cb-4720-9a26-c4048142be89",
+      "company": "Caesars Entertainment",
+      "title": "SOC Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1QQ",
+      "locations": [
+        "Las Vegas, NV"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1795132800,
+      "lane": "design",
+      "source": "community",
+      "keywords": [
+        "soc"
+      ]
+    },
+    {
       "id": "7ac4b421-d3f4-42bf-b7ba-986313d476c8",
       "company": "Analog Devices",
       "title": "Digital Design Engineer Intern",
@@ -301,23 +337,6 @@
       "keywords": [
         "design engineer",
         "digital design"
-      ]
-    },
-    {
-      "id": "02f4e59a-2b01-4795-b089-f130201b9407",
-      "company": "General Dynamics Mission Systems",
-      "title": "FPGA Engineer Intern",
-      "url": "https://go.vansh.nyc/1i0",
-      "locations": [
-        "Manassas, VA"
-      ],
-      "season": "Summer",
-      "sponsorship": "Other",
-      "posted": 1793864886,
-      "lane": "design",
-      "source": "community",
-      "keywords": [
-        "fpga"
       ]
     },
     {
@@ -939,6 +958,23 @@
         "asic",
         "asic design",
         "design engineer"
+      ]
+    },
+    {
+      "id": "0aa64fe1-554c-4273-9093-48f6afeeee27",
+      "company": "Qube Research and Technologies",
+      "title": "FPGA Engineering Intern",
+      "url": "https://go.vansh.nyc/1Q2",
+      "locations": [
+        "New York, NY"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1791294208,
+      "lane": "design",
+      "source": "community",
+      "keywords": [
+        "fpga"
       ]
     },
     {
