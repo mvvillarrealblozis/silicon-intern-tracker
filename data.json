@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-04T07:42:06+00:00",
+  "updated_at": "2026-12-05T07:12:51+00:00",
   "seasons": [
     "Summer"
   ],
   "counts": {
-    "total": 77,
+    "total": 78,
     "design": 52,
-    "verification": 25
+    "verification": 26
   },
   "roles": [
+    {
+      "id": "7b92d913-9732-400c-9f6c-339db8f768c9",
+      "company": "Ambiq",
+      "title": "Verification Engineer Intern",
+      "url": "https://go.vansh.nyc/1SI",
+      "locations": [
+        "Austin, TX"
+      ],
+      "season": "Summer",
+      "sponsorship": "Other",
+      "posted": 1796403123,
+      "lane": "verification",
+      "source": "community",
+      "keywords": [
+        "verification",
+        "verification engineer"
+      ]
+    },
     {
       "id": "ff2a9699-5faa-4ee4-abda-ffc8fd0382a1",
       "company": "Rivian",
